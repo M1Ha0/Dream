@@ -1,0 +1,21 @@
+header{
+    margin: 0 auto;
+    width: 100vw;
+    height: 5vh;
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+        .imgLog{
+            width: 202px;
+            height: 43px;
+        }
+    ul{
+        display: flex;
+        text-decoration: none;
+        list-style-type: none;
+        align-items: center;
+        justify-content: space-between;
+        width: 35%;
+        height: 100%;
+    }
+}
